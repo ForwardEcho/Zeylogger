@@ -62,8 +62,8 @@ CHAT_ID=your_chat_id_here
 
 ### 1. Clone the repo
 ```bash
-git clone https://github.com/ForwardEcho/keylogger.git
-cd keylogger
+git clone https://github.com/ForwardEcho/Zeylogger.git
+cd Zeylogger
 ```
 
 ### 2. Install dependencies
